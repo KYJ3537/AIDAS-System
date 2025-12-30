@@ -1,0 +1,6 @@
+[submodule "3rdparty/YOLOs-CPP"]
+	path = 3rdparty/YOLOs-CPP
+	url = https://github.com/KYJ3537/YOLOs-CPP.git
+[submodule "3rdparty/Depths-CPP"]
+	path = 3rdparty/Depths-CPP
+	url = https://github.com/KYJ3537/Depths-CPP.git
